@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StayFocused</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      width: 300px;
+      padding: 15px;
+      background-color: #fff;
+      color: #333;
+    }
+    h1 {
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .timer-box {
+      background: #f1f5f9;
+      border-radius: 6px;
+      padding: 6px 12px;
+      text-align: center;
+      font-weight: bold;
+      color: #1e3a8a;
+      font-size: 18px;
+    }
+    .highlight {
+      font-weight: bold;
+    }
+    #blockBtn {
+      color: #b91c1c;
+      text-decoration: underline;
+      border: none;
+      background: none;
+      cursor: pointer;
+      padding: 0;
+      font-size: 14px;
+    }
+    .footer-link {
+      font-size: 12px;
+      color: #555;
+      margin-top: 10px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    input[type="number"] {
+      width: 50px;
+      padding: 4px;
+      margin-left: 10px;
+    }
+    button {
+      margin-top: 10px;
+      width: 100%;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+    ul li span {
+      cursor: pointer;
+      color: #b91c1c;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <img src="icons8-blocked-access-48.png" width="20" />
+    StayFocusd
+  </h1>
+
+  <div class="row">
+    <div>You are currently on:</div>
+    <div class="highlight" id="currentSite">Loading...</div>
+  </div>
+
+  <p>
+    <button id="blockBtn">Block this entire site</button>
+  </p>
+
+  <div class="row">
+    <div class="timer-box" id="countdown">00:00:00</div>
+  </div>
+
+  <div class="row">
+    <label for="minutes">Block for:</label>
+    <input type="number" id="minutes" value="25" min="1" />
+    min
+  </div>
+
+  <button id="startBtn">Start Timer</button>
+
+  <div class="footer-link" id="toggleAdvanced">Advanced options</div>
+
+  <div id="advancedSection" style="display:none; margin-top:15px;">
+    <h3 style="font-size: 14px;">Blocked Web Sites</h3>
+    <ul id="siteList"></ul>
+
+    <div style="margin-top:10px;">
+      <input type="text" id="newSite" placeholder="Enter website (e.g. twitter.com)" />
+      <button id="addSiteBtn">+ Add Blocked Website</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

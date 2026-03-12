@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "StayFocusd",
+  "version": "1.0",
+  "description": "A productivity extension to block distracting websites",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons8-blocked-access-24.png",
+      "32": "icons8-blocked-access-24.png",
+      "48": "icons8-blocked-access-48.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "webNavigation",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "48": "icons8-blocked-access-48.png",
+    "96": "icons8-blocked-access-96.png",
+    "128": "icons8-blocked-access-96.png"
+  }
+}

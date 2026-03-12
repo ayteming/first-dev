@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      background-color: #f8f9fa;
+    }
+    h1 {
+      color: #dc3545;
+      font-size: 80px;
+    }
+    p {
+      margin-bottom: 20px;
+      font-size: 50px;
+    }
+    button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Site Blocked</h1>
+  <p>This website is blocked by StayFocusd to help you stay productive.</p>
+  <button id="goBack">Go Back</button>
+  
+  <script>
+    document.getElementById('goBack').addEventListener('click', function() {
+      window.history.back();
+    });
+  </script>
+</body>
+</html>
